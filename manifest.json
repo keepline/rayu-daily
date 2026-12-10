@@ -1,6 +1,14 @@
 {
-  "generated_at": "2026-12-09T20:05:04+08:00",
+  "generated_at": "2026-12-10T19:17:18+08:00",
   "days": [
+    {
+      "date": "2026-12-10",
+      "title": "用量",
+      "weather": "",
+      "mood": "",
+      "summary": "",
+      "words": 392
+    },
     {
       "date": "2026-12-09",
       "title": "Hermes 升到 1.0 · AI 术语小抄增补 LoopMax / Theta / 更新感知推理 · 用量",
