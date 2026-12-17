@@ -12,6 +12,7 @@
 - [财务领航中心](https://finance-command-center.rayushen.workers.dev) · 央和府装修/还款看板（Workers 公开） · [仓库](https://github.com/keepline/finance-command-center)（私有）
 - [pixelfx](https://keepline.github.io/pixelfx/) · 像素特效画廊（warlock + Medusa） · [仓库](https://github.com/keepline/pixelfx)
 - [liveflora-ugc](https://keepline.github.io/liveflora-ugc/) · LiveFlora 活植工坊：三套程序化 UGC 题材（花间集 / 潮光工坊 / 灵芽工坊） · [仓库](https://github.com/keepline/liveflora-ugc)
+- [kestrel-rescue](https://keepline.github.io/kestrel-rescue/) · Kestrel Rescue 风眼营救：像素倾转旋翼无人战机 + 三地貌风场原型（Phase 0） · [仓库](https://github.com/keepline/kestrel-rescue)
 
 ### 其它 keepline 站点 / 仓库
 
