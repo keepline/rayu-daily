@@ -54,3 +54,17 @@ python3 -m http.server 8000
 
 GitHub Pages 从 `main` 分支根目录发布，站点地址：
 https://keepline.github.io/rayu-daily/
+
+## 开发环境清单（Rayu-Working）
+
+- 网页：[dev-env.html](https://keepline.github.io/rayu-daily/dev-env.html)（搜索、分类筛选、复制路径、更新日志）
+- Markdown：`DEV_ENV.md`；结构化数据：`data/dev-env.json`（含 `updated_at` 与 `history`）
+- 长期规则 / 订阅（人工维护，脱敏）：`tools/dev-env-standing.json`
+- 更新脚本（在 Rayu-Working 上运行，只读采集，自动对比上次快照记录变化）：
+
+```powershell
+powershell -ExecutionPolicy Bypass -File D:\AI\rayu-daily\tools\audit-rayu-working-env.ps1 -DiaryDate today
+# 可选 -Commit -Push 自动提交推送；不加 -DiaryDate 则只更新 JSON / Markdown
+```
+
+接入每日日记：写完当天 `diary/YYYY-MM-DD.md` 后运行上面的命令（`-DiaryDate today`），脚本会在「## 项目清单」之前插入或替换「## 开发环境清单」小节并重建 `manifest.json`。

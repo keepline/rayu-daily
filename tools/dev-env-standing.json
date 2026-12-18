@@ -1,0 +1,13 @@
+{
+  "note": "长期规则与订阅（人工维护，已脱敏）。audit-rayu-working-env.ps1 会把它并入「订阅与 AI / 模型配置」分类。只写服务名、方案、账号标识、Base URL、默认模型；禁止写入任何密钥。",
+  "items": [
+    { "name": "长期规则 · 本地 Codex 模型", "value": "Rayu-Working 本地 Codex CLI 开发一律显式使用 gpt-6.3-astra（Astra 6.3）", "note": "Rayu 2026-12-18 长期规则", "status": "rule" },
+    { "name": "长期规则 · LLM 代理", "value": "OpenAI 兼容接口 https://llm.ziy.cc/v1；默认优先高性价比模型（DeepSeek-V4-Flash 用于冒烟 / 轻量任务），复杂工程任务再升级 Pro / Claude / GPT", "path": "https://llm.ziy.cc/v1", "status": "rule" },
+    { "name": "长期规则 · Tripo 3D 生成", "value": "优先使用 Tripo Studio 网页端（https://studio.tripo3d.ai/）消耗订阅积分；账号 ryuuuuu（Google 登录 rayu.shen@gmail.com），方案 Max；tripo-cli OpenAPI 积分仅在需要自动化批跑或网页不便时使用", "path": "https://studio.tripo3d.ai/", "note": "Rayu 2026-12-18 长期规则", "status": "rule" },
+    { "name": "长期规则 · Blender 版本", "value": "Blender 默认使用 5.3 及以上版本；Blender 只在 Rayu-Working 本机运行（RTX 4090）", "note": "Rayu 2026-12-18 长期规则", "status": "rule" },
+    { "name": "长期规则 · 编码方式", "value": "仓库编码优先 Rayu-Working 本地 ChatGPT Codex CLI；Unity / 团结引擎编程一律用本地 Codex CLI（codex exec --sandbox workspace-write）", "status": "rule" },
+    { "name": "订阅 · Cursor", "value": "Cursor Team（团队周额度）", "path": "https://cursor.com/dashboard?tab=usage", "status": "active" },
+    { "name": "订阅 · Google AI Pro", "value": "Google AI Pro (5 TB) 年付，经港区 Google Play 购买（官方确认港区付款无法获得 Antigravity Pro 权益；已申请退款并取消，处理中）", "note": "截至 2026-11-30 的记录", "status": "refund-pending" },
+    { "name": "订阅 · Tripo Studio", "value": "Max 方案 · 账号 ryuuuuu", "path": "https://studio.tripo3d.ai/", "status": "active" }
+  ]
+}
