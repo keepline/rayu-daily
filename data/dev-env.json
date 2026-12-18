@@ -1,0 +1,646 @@
+{
+    "schema_version":  1,
+    "title":  "Rayu-Working 开发环境清单",
+    "host":  "RAYU-WORKING",
+    "updated_at":  "2026-12-18T17:06:07+08:00",
+    "timezone":  "Asia/Shanghai (UTC+8)",
+    "generator":  "tools/audit-rayu-working-env.ps1",
+    "redaction":  "不含任何 API key / token / cookie / 密码 / webhook 密钥；仅记录服务名、方案、账号标识、Base URL、默认模型与配置状态",
+    "categories":  [
+                       {
+                           "id":  "hardware",
+                           "title":  "硬件与系统",
+                           "items":  [
+                                         {
+                                             "name":  "主机名",
+                                             "value":  "RAYU-WORKING"
+                                         },
+                                         {
+                                             "name":  "操作系统",
+                                             "value":  "Microsoft Windows 11 专业版 26H2 (build 26300.10248, 64-bit)"
+                                         },
+                                         {
+                                             "name":  "整机",
+                                             "value":  "ASUS System Product Name"
+                                         },
+                                         {
+                                             "name":  "CPU",
+                                             "value":  "Intel(R) Core(TM) Ultra 7 270K Plus · 24 核 / 24 线程"
+                                         },
+                                         {
+                                             "name":  "内存",
+                                             "value":  "63.3 GB"
+                                         },
+                                         {
+                                             "name":  "GPU（NVIDIA）",
+                                             "value":  "NVIDIA GeForce RTX 4090 · 驱动 616.92 · 显存 24564 MiB · CUDA 13.4",
+                                             "path":  "nvidia-smi"
+                                         },
+                                         {
+                                             "name":  "显示适配器 · OrayIddDriver Device",
+                                             "value":  "驱动 17.50.19.949"
+                                         },
+                                         {
+                                             "name":  "显示适配器 · Intel(R) Graphics",
+                                             "value":  "驱动 32.0.101.9033"
+                                         },
+                                         {
+                                             "name":  "磁盘 C:",
+                                             "value":  "1862 GB · 可用 918 GB"
+                                         },
+                                         {
+                                             "name":  "磁盘 D:",
+                                             "value":  "3815 GB · 可用 592 GB"
+                                         },
+                                         {
+                                             "name":  "磁盘 E:",
+                                             "value":  "3726 GB · 可用 1424 GB"
+                                         },
+                                         {
+                                             "name":  "磁盘 F:",
+                                             "value":  "3726 GB · 可用 2945 GB · 新加卷"
+                                         },
+                                         {
+                                             "name":  "磁盘 G:",
+                                             "value":  "1862 GB · 可用 872 GB · Google Drive"
+                                         },
+                                         {
+                                             "name":  "IPv4 · 以太网 5",
+                                             "value":  "10.8.4.11"
+                                         },
+                                         {
+                                             "name":  "IPv4 · 以太网 2",
+                                             "value":  "172.19.83.237"
+                                         },
+                                         {
+                                             "name":  "IPv4 · Tailscale",
+                                             "value":  "100.71.144.30"
+                                         },
+                                         {
+                                             "name":  "IPv4 · Xingliu",
+                                             "value":  "198.18.0.1"
+                                         },
+                                         {
+                                             "name":  "电源计划",
+                                             "value":  "高性能"
+                                         },
+                                         {
+                                             "name":  "锁屏保活（交流电）",
+                                             "value":  "睡眠：从不 · 休眠：从不 · 显示器关闭：15 分钟",
+                                             "note":  "2026-12-17 起为锁屏保活关闭交流电睡眠/休眠，显示器 15 分钟熄屏"
+                                         }
+                                     ]
+                       },
+                       {
+                           "id":  "subscriptions",
+                           "title":  "订阅与 AI / 模型配置（已脱敏）",
+                           "items":  [
+                                         {
+                                             "name":  "长期规则 · 本地 Codex 模型",
+                                             "value":  "Rayu-Working 本地 Codex CLI 开发一律显式使用 gpt-6.3-astra（Astra 6.3）",
+                                             "note":  "Rayu 2026-12-18 长期规则",
+                                             "status":  "rule"
+                                         },
+                                         {
+                                             "name":  "长期规则 · LLM 代理",
+                                             "value":  "OpenAI 兼容接口 https://llm.ziy.cc/v1；默认优先高性价比模型（DeepSeek-V4-Flash 用于冒烟 / 轻量任务），复杂工程任务再升级 Pro / Claude / GPT",
+                                             "path":  "https://llm.ziy.cc/v1",
+                                             "status":  "rule"
+                                         },
+                                         {
+                                             "name":  "长期规则 · Tripo 3D 生成",
+                                             "value":  "优先使用 Tripo Studio 网页端（https://studio.tripo3d.ai/）消耗订阅积分；账号 ryuuuuu（Google 登录 rayu.shen@gmail.com），方案 Max；tripo-cli OpenAPI 积分仅在需要自动化批跑或网页不便时使用",
+                                             "path":  "https://studio.tripo3d.ai/",
+                                             "note":  "Rayu 2026-12-18 长期规则",
+                                             "status":  "rule"
+                                         },
+                                         {
+                                             "name":  "长期规则 · Blender 版本",
+                                             "value":  "Blender 默认使用 5.3 及以上版本；Blender 只在 Rayu-Working 本机运行（RTX 4090）",
+                                             "note":  "Rayu 2026-12-18 长期规则",
+                                             "status":  "rule"
+                                         },
+                                         {
+                                             "name":  "长期规则 · 编码方式",
+                                             "value":  "仓库编码优先 Rayu-Working 本地 ChatGPT Codex CLI；Unity / 团结引擎编程一律用本地 Codex CLI（codex exec --sandbox workspace-write）",
+                                             "status":  "rule"
+                                         },
+                                         {
+                                             "name":  "订阅 · Cursor",
+                                             "value":  "Cursor Team（团队周额度）",
+                                             "path":  "https://cursor.com/dashboard?tab=usage",
+                                             "status":  "active"
+                                         },
+                                         {
+                                             "name":  "订阅 · Google AI Pro",
+                                             "value":  "Google AI Pro (5 TB) 年付，经港区 Google Play 购买（官方确认港区付款无法获得 Antigravity Pro 权益；已申请退款并取消，处理中）",
+                                             "note":  "截至 2026-11-30 的记录",
+                                             "status":  "refund-pending"
+                                         },
+                                         {
+                                             "name":  "订阅 · Tripo Studio",
+                                             "value":  "Max 方案 · 账号 ryuuuuu",
+                                             "path":  "https://studio.tripo3d.ai/",
+                                             "status":  "active"
+                                         },
+                                         {
+                                             "name":  "Codex 配置（config.toml）",
+                                             "value":  "model = gpt-6.3-astra · reasoning = xhigh · provider = 默认（OpenAI / ChatGPT 登录） · windows sandbox = elevated",
+                                             "path":  "C:\\Users\\shenyu\\.codex\\config.toml",
+                                             "note":  "Codex 内 MCP：node_repl、tuanjie",
+                                             "status":  "configured"
+                                         },
+                                         {
+                                             "name":  "Hermes Agent 模型配置",
+                                             "value":  "default = anthropic/claude-sonnet-4.6 · provider = custom · base_url = https://llm.ziy.cc/v1",
+                                             "path":  "C:\\Users\\shenyu\\.hermes\\config.yaml",
+                                             "note":  "仅记录模型 / 提供方 / Base URL，密钥不读取",
+                                             "status":  "configured"
+                                         },
+                                         {
+                                             "name":  "GitHub",
+                                             "value":  "gh：gh CLI 未登录（git 推送走 Git Credential Manager） · git user.name = keepline",
+                                             "path":  "https://github.com/keepline"
+                                         },
+                                         {
+                                             "name":  "Cursor Origin",
+                                             "value":  "命名空间 kunpo（活跃仓库如 kunpo/ai-brief）",
+                                             "path":  "https://cursor.com/codebase/kunpo",
+                                             "note":  "来自长期记录，未在本机校验"
+                                         },
+                                         {
+                                             "name":  "Tailscale",
+                                             "value":  "节点 rayu-working · 100.71.144.30",
+                                             "path":  "C:\\Program Files\\Tailscale\\tailscale.exe",
+                                             "status":  "connected"
+                                         }
+                                     ]
+                       },
+                       {
+                           "id":  "cli",
+                           "title":  "CLI 工具与运行时",
+                           "items":  [
+                                         {
+                                             "name":  "codex",
+                                             "value":  "codex-cli 0.177.4",
+                                             "path":  "C:\\Users\\shenyu\\AppData\\Roaming\\npm\\codex.ps1",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "agy",
+                                             "value":  "1.5.32",
+                                             "path":  "C:\\Users\\shenyu\\AppData\\Local\\agy\\bin\\agy.exe",
+                                             "note":  "Google Antigravity CLI（不在 PATH，位于 %LOCALAPPDATA%\\agy\\bin）",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "gh",
+                                             "value":  "gh version 2.106.0 (2026-11-25)",
+                                             "path":  "C:\\Program Files\\GitHub CLI\\gh.exe",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "git",
+                                             "value":  "git version 2.51.0.windows.2",
+                                             "path":  "C:\\Program Files\\Git\\cmd\\git.exe",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "git-lfs",
+                                             "value":  "git-lfs/3.4.1",
+                                             "path":  "C:\\Program Files\\Git LFS\\git-lfs.exe",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "node",
+                                             "value":  "v24.12.0",
+                                             "path":  "C:\\Program Files\\nodejs\\node.exe",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "npm",
+                                             "value":  "11.6.2",
+                                             "path":  "C:\\Program Files\\nodejs\\npm.ps1",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "pnpm",
+                                             "value":  "11.1.0",
+                                             "path":  "C:\\Users\\shenyu\\AppData\\Roaming\\npm\\pnpm.ps1",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "python",
+                                             "value":  "Python 3.14.2",
+                                             "path":  "C:\\Python314\\python.exe",
+                                             "note":  "C:\\Python314\\python.exe → Python 3.14.2；C:\\Users\\shenyu\\AppData\\Local\\Programs\\Python\\Python310\\python.exe → Python 3.10.8；C:\\Users\\shenyu\\AppData\\Local\\hermes\\hermes-agent\\venv\\Scripts\\python.exe → Python 3.12.11",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "py",
+                                             "value":  "Python 3.14.2",
+                                             "path":  "C:\\Windows\\py.exe",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "uv",
+                                             "value":  "uv 0.13.0 (4ecd0eff2 2026-10-09 x86_64-pc-windows-msvc)",
+                                             "path":  "C:\\Users\\shenyu\\AppData\\Local\\hermes\\data\\bin\\uv.exe",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "uvx",
+                                             "value":  "uvx 0.13.0 (4ecd0eff2 2026-10-09 x86_64-pc-windows-msvc)",
+                                             "path":  "C:\\Users\\shenyu\\AppData\\Local\\hermes\\data\\bin\\uvx.exe",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "hermes",
+                                             "value":  "Hermes Agent v1.0.0 (2026.9.24) · stable · local 2e0157dd9307",
+                                             "path":  "C:\\Users\\shenyu\\AppData\\Local\\hermes\\bin\\hermes.exe",
+                                             "note":  "C:\\Users\\shenyu\\AppData\\Local\\hermes\\bin\\hermes.exe → Hermes Agent v1.0.0 (2026.9.24) · stable · local 2e0157dd9307；C:\\Users\\shenyu\\AppData\\Local\\hermes\\bin\\hermes.bat → Hermes Agent v0.13.0 (2026.5.7)；C:\\Users\\shenyu\\AppData\\Local\\hermes\\bin\\hermes.cmd → Hermes Agent v1.0.0 (2026.9.24) · stable · local 2e0157dd9307；C:\\Users\\shenyu\\AppData\\Local\\hermes\\data\\bin\\hermes.exe → Hermes Agent v1.0.0 (2026.9.24) · stable · local 2e0157dd9307；C:\\Users\\shenyu\\AppData\\Local\\hermes\\hermes-agent\\venv\\Scripts\\hermes.exe → Hermes Agent v0.13.0 (2026.5.7)",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "tailscale",
+                                             "value":  "1.104.7",
+                                             "path":  "C:\\Program Files\\Tailscale\\tailscale.exe",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "ffmpeg",
+                                             "value":  "ffmpeg version 8.1.1-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+                                             "path":  "C:\\Users\\shenyu\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-8.1.1-full_build\\bin\\ffmpeg.exe",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "docker",
+                                             "value":  "Docker version 29.2.1, build a5c7197",
+                                             "path":  "C:\\Program Files\\Docker\\Docker\\resources\\bin\\docker.exe",
+                                             "note":  "Docker Desktop 4.63.0（守护进程未运行时仅显示客户端版本）",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "wsl",
+                                             "value":  "WSL 版本: 3.0.5.0 内核版本: 6.18.58.1-1 WSLg 版本: 1.0.79 MSRDC 版本: 1.2.7391 Direct3D 版本: 1.611.1-81528511 DXCore 版本: 10.0.26100.1-240331-1435.ge-release Windows 版本: 10.0.26300.10248",
+                                             "path":  "C:\\Windows\\system32\\wsl.exe",
+                                             "note":  "发行版：NAME STATE VERSION * Ubuntu Stopped 2 docker-desktop Stopped 2",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "claude",
+                                             "value":  "2.1.332 (Claude Code)",
+                                             "path":  "C:\\Users\\shenyu\\AppData\\Roaming\\npm\\claude.ps1",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "ollama",
+                                             "value":  "已安装 0.32.14",
+                                             "path":  "C:\\Users\\shenyu\\AppData\\Local\\Programs\\Ollama\\ollama.exe",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "tripo-cli",
+                                             "value":  "未安装 / 不在 PATH",
+                                             "status":  "missing"
+                                         },
+                                         {
+                                             "name":  "tripo-cli（Grok Bot 云端 box）",
+                                             "value":  "tripo-cli 0.11.6（npm 全局，box 侧）",
+                                             "path":  "/home/box/.local/lib/node_modules/tripo-cli",
+                                             "note":  "不在 Rayu-Working 本机；按 2026-12-18 规则，3D 生成优先用 Tripo Studio 网页端订阅积分",
+                                             "status":  "box-only"
+                                         }
+                                     ]
+                       },
+                       {
+                           "id":  "software",
+                           "title":  "创作与开发软件",
+                           "items":  [
+                                         {
+                                             "name":  "Blender · Blender 4.5",
+                                             "value":  "Blender 4.5.1 LTS",
+                                             "path":  "C:\\Program Files\\Blender Foundation\\Blender 4.5\\blender.exe",
+                                             "note":  "MCP 插件：社区版 blender_mcp.py v2.9",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "Blender · Blender 5.0",
+                                             "value":  "Blender 5.0.1",
+                                             "path":  "C:\\Program Files\\Blender Foundation\\Blender 5.0\\blender.exe",
+                                             "note":  "MCP 插件：社区版 blender_mcp.py v2.9",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "Blender · Blender 5.1",
+                                             "value":  "Blender 5.1.0",
+                                             "path":  "C:\\Program Files\\Blender Foundation\\Blender 5.1\\blender.exe",
+                                             "note":  "MCP 插件：社区版 blender_mcp.py v2.9；官方 Lab MCP bl_ext.lab_blender_org.mcp 1.0.0",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "Blender · Blender 5.2",
+                                             "value":  "Blender 5.2.2 LTS",
+                                             "path":  "C:\\Program Files\\Blender Foundation\\Blender 5.2\\blender.exe",
+                                             "note":  "MCP 插件：社区版 blender_mcp.py v2.9；官方 Lab MCP bl_ext.lab_blender_org.mcp 1.0.0",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "Blender 5.3+",
+                                             "value":  "尚未安装（当前最高 Blender 5.2.2 LTS）",
+                                             "note":  "2026-12-18 起长期规则：Blender 默认使用 5.3 及以上版本",
+                                             "status":  "missing"
+                                         },
+                                         {
+                                             "name":  "Unity Hub",
+                                             "value":  "3.4.2",
+                                             "path":  "C:\\Program Files\\Unity Hub",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "Unity Editor · Unity 2022.2.16f1",
+                                             "value":  "2022.2.16f1_d535843d11e1",
+                                             "path":  "C:\\Program Files\\Unity 2022.2.16f1\\Editor\\Unity.exe",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "Unity Editor · Unity 2022.3.0f1",
+                                             "value":  "2022.3.0f1_fb119bb0b476",
+                                             "path":  "C:\\Program Files\\Unity 2022.3.0f1\\Editor\\Unity.exe",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "Unity Editor · 2021.3.10f1",
+                                             "value":  "2021.3.10f1_1c7d0df0160b",
+                                             "path":  "C:\\Program Files\\Unity\\Hub\\Editor\\2021.3.10f1\\Editor\\Unity.exe",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "Tuanjie Hub（团结引擎）",
+                                             "value":  "1.4.9",
+                                             "path":  "C:\\Program Files\\Tuanjie Hub",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "Tuanjie Editor · 2022.3.62t10",
+                                             "value":  "2022.3.62t10_94a36fdd07ef",
+                                             "path":  "C:\\Program Files\\Tuanjie\\Hub\\Editor\\2022.3.62t10\\Editor\\Tuanjie.exe",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "Tuanjie Cowork",
+                                             "value":  "1.1.2",
+                                             "path":  "C:\\Users\\shenyu\\AppData\\Local\\Programs\\Tuanjie Cowork",
+                                             "note":  "提供 tuanjie / unity-mcp 服务",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "Houdini",
+                                             "value":  "Houdini 22.0.466",
+                                             "path":  "C:\\Program Files\\Side Effects Software\\Houdini 22.0.466",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "ZBrush",
+                                             "value":  "2024.0.4",
+                                             "path":  "C:\\Program Files\\Maxon ZBrush 2024",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "ComfyUI（Windows portable）",
+                                             "value":  "0.43.0",
+                                             "path":  "D:\\AI\\ComfyUI_windows_portable",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "Cinema 4D 2026",
+                                             "value":  "2026.3.1",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "Redshift",
+                                             "value":  "2026.2.1",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "Nuke",
+                                             "value":  "15.1.3",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "Substance 3D Painter",
+                                             "value":  "9.1.2",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "Substance 3D Designer",
+                                             "value":  "12.4.1",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "Plasticity",
+                                             "value":  "26.1.3.0",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "SketchUp 2025",
+                                             "value":  "25.0.575.244",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "Photoshop",
+                                             "value":  "28.0.1.8",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "Illustrator",
+                                             "value":  "31.0.1",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "After Effects 2026",
+                                             "value":  "26.5",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "Premiere Pro",
+                                             "value":  "24.4.1",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "DaVinci Resolve",
+                                             "value":  "18.6.30019",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "AutoCAD 2026",
+                                             "value":  "25.1.60.0",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "Revit 2026",
+                                             "value":  "26.2.0.20",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "Bambu Studio",
+                                             "value":  "02.09.01.70",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "Cursor",
+                                             "value":  "3.6.31",
+                                             "path":  "C:\\Program Files\\cursor\\Cursor.exe",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "VS Code",
+                                             "value":  "1.138.0",
+                                             "path":  "C:\\Users\\shenyu\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "Obsidian",
+                                             "value":  "1.8.4.0",
+                                             "path":  "C:\\Program Files\\Obsidian\\Obsidian.exe",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "Orca",
+                                             "value":  "1.4.0.0",
+                                             "path":  "C:\\Users\\shenyu\\AppData\\Local\\Programs\\orca\\Orca.exe",
+                                             "note":  "安装包版本 1.4.312",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "Google Antigravity（桌面）",
+                                             "value":  "2.39.0.0",
+                                             "path":  "C:\\Users\\shenyu\\AppData\\Local\\Programs\\antigravity\\Antigravity.exe",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "DualMeter（额度挂件）",
+                                             "value":  "1.1.5.0",
+                                             "path":  "C:\\Users\\shenyu\\AppData\\Local\\Programs\\DualMeter\\DualMeter.exe",
+                                             "note":  "运行中 · 开机自启：是",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "Antigravity Tools",
+                                             "value":  "4.0.4",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "Claude（桌面）",
+                                             "value":  "1.1.4173",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "LM Studio",
+                                             "value":  "0.4.25+1",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "Ollama",
+                                             "value":  "0.32.14",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "Visual Studio 生成工具 2022",
+                                             "value":  "17.14.23",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "微信开发者工具",
+                                             "value":  "2.02.2609240",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "火绒终端安全",
+                                             "value":  "2.0.20.3",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "Docker Desktop",
+                                             "value":  "4.63.0",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "WSL",
+                                             "value":  "3.0.5.0",
+                                             "status":  "installed"
+                                         },
+                                         {
+                                             "name":  "Grok Bot（桌面）",
+                                             "value":  "1.13.1",
+                                             "status":  "installed"
+                                         }
+                                     ]
+                       },
+                       {
+                           "id":  "mcp",
+                           "title":  "MCP 服务",
+                           "items":  [
+                                         {
+                                             "name":  "blender",
+                                             "value":  "python d:\\AI\\cursor\\blender_MCP\\blender_mcp_bridge.py",
+                                             "path":  "C:\\Users\\shenyu\\.cursor\\mcp.json",
+                                             "note":  "官方 Lab MCP 桥接（blender_mcp_bridge.py），默认端口 9876",
+                                             "status":  "configured"
+                                         },
+                                         {
+                                             "name":  "tuanjie-pixelfxlab",
+                                             "value":  "C:\\Users\\shenyu\\AppData\\Local\\Programs\\Tuanjie Cowork\\cli\\bin\\win32-x64\\codely.exe serve unity-mcp --stdio --unity-project-path D:\\UnityProjects\\PixelFxLab",
+                                             "path":  "C:\\Users\\shenyu\\.cursor\\mcp.json",
+                                             "note":  "Tuanjie / Unity MCP（stdio）",
+                                             "status":  "configured"
+                                         },
+                                         {
+                                             "name":  "blender-community",
+                                             "value":  "C:\\Users\\shenyu\\AppData\\Local\\hermes\\data\\bin\\uvx.exe mcp-for-blender",
+                                             "path":  "C:\\Users\\shenyu\\.cursor\\mcp.json",
+                                             "note":  "社区版 MCP for Blender（ahujasid/mcp-for-blender），默认端口 9876，与 Lab MCP 共用端口需手动切换",
+                                             "status":  "configured"
+                                         },
+                                         {
+                                             "name":  "blender",
+                                             "value":  "python d:\\AI\\cursor\\blender_MCP\\blender_mcp_bridge.py",
+                                             "path":  "D:\\AI\\cursor\\blender_MCP\\.cursor\\mcp.json",
+                                             "note":  "官方 Lab MCP 桥接（blender_mcp_bridge.py），默认端口 9876",
+                                             "status":  "configured"
+                                         },
+                                         {
+                                             "name":  "blender-community",
+                                             "value":  "C:\\Users\\shenyu\\AppData\\Local\\hermes\\data\\bin\\uvx.exe mcp-for-blender",
+                                             "path":  "D:\\AI\\cursor\\blender_MCP\\.cursor\\mcp.json",
+                                             "note":  "社区版 MCP for Blender（ahujasid/mcp-for-blender），默认端口 9876，与 Lab MCP 共用端口需手动切换",
+                                             "status":  "configured"
+                                         },
+                                         {
+                                             "name":  "node_repl",
+                                             "value":  "C:\\Program Files\\WindowsApps\\OpenAI.Codex_26.1212.5555.0_x64__2p2nqsd0c76g0\\app\\resources\\cua_node\\bin\\node_repl.exe",
+                                             "path":  "C:\\Users\\shenyu\\.codex\\config.toml",
+                                             "note":  "Codex 配置内的 MCP 服务",
+                                             "status":  "configured"
+                                         },
+                                         {
+                                             "name":  "tuanjie",
+                                             "value":  "C:\\Users\\shenyu\\AppData\\Local\\Programs\\Tuanjie Cowork\\cli\\bin\\win32-x64\\codely.exe serve unity-mcp --stdio --unity-project-path D:\\UnityProjects\\PixelFxLab",
+                                             "path":  "C:\\Users\\shenyu\\.codex\\config.toml",
+                                             "note":  "Codex 配置内的 MCP 服务",
+                                             "status":  "configured"
+                                         }
+                                     ]
+                       }
+                   ],
+    "history":  [
+                    {
+                        "at":  "2026-12-18T17:05:08+08:00",
+                        "summary":  "首次盘点：建立 Rayu-Working 开发环境清单（106 项）",
+                        "changes":  [
+                                        "Blender：Blender 4.5.1 LTS、Blender 5.0.1、Blender 5.1.0、Blender 5.2.2 LTS；尚未安装 5.3+",
+                                        "新建 dev-env.html 网页、DEV_ENV.md 与 data/dev-env.json，并接入日记"
+                                    ]
+                    }
+                ]
+}

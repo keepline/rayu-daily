@@ -385,7 +385,7 @@ $categories = @(
 # ---------------- 差异对比与历史 ----------------
 function Flatten($doc) {
   $map = [ordered]@{}
-  foreach ($c in $doc.categories) { foreach ($it in $c.items) { $map["$($c.title) › $($it.name)"] = "$($it.value)" } }
+  foreach ($c in $doc.categories) { foreach ($it in $c.items) { $k = "$($c.title) › $($it.name)"; if ($it.path) { $k += " [$($it.path)]" }; $map[$k] = "$($it.value)" } }
   $map
 }
 $now = NowSh
@@ -400,7 +400,7 @@ if ($prev) {
   if ($prev.history) { $history = @($prev.history) }
   $old = Flatten $prev
   $new = [ordered]@{}
-  foreach ($c in $categories) { foreach ($it in $c.items) { $new["$($c.title) › $($it.name)"] = "$($it.value)" } }
+  foreach ($c in $categories) { foreach ($it in $c.items) { $k2 = "$($c.title) › $($it.name)"; if ($it.path) { $k2 += " [$($it.path)]" }; $new[$k2] = "$($it.value)" } }
   foreach ($k in $new.Keys) {
     if (-not $old.Contains($k)) { $changes += "新增：$k = $($new[$k])" }
     elseif ($old[$k] -ne $new[$k]) { $changes += "变更：$k：$($old[$k]) → $($new[$k])" }
@@ -412,7 +412,8 @@ if ($prev) {
 } else {
   $cnt = ($categories | ForEach-Object { $_.items.Count } | Measure-Object -Sum).Sum
   $history = @([pscustomobject][ordered]@{ at = $stamp; summary = "首次盘点：建立 Rayu-Working 开发环境清单（$cnt 项）"; changes = @(
-    'Blender：' + (($blenderVers | ForEach-Object { $_.ver }) -join '、') + $(if ($has53) { '；已安装 5.3+' } else { '；尚未安装 5.3+' }),
+    'Blender：' + (($blenderVers | ForEach-Object { $_.ver }) -join '、') + $(if ($has53) { '；已安装 5.3+' } else { '；尚未安装 5.3+' })
+,
     '新建 dev-env.html 网页、DEV_ENV.md 与 data/dev-env.json，并接入日记'
   ) })
 }
@@ -437,7 +438,7 @@ function MdEsc($s) { "$s" -replace '\|', '\|' -replace '\r?\n', ' ' }
 $md = New-Object System.Collections.Generic.List[string]
 $md.Add('# Rayu-Working 开发环境清单')
 $md.Add('')
-$md.Add("（由 `tools/audit-rayu-working-env.ps1` 自动生成；网页版：[dev-env.html]($($SiteBase)dev-env.html)。所有密钥均已脱敏。）")
+$md.Add('（由 `tools/audit-rayu-working-env.ps1` 自动生成；' + '网页版：[dev-env.html](' + $SiteBase + 'dev-env.html)。所有密钥均已脱敏。）')
 $md.Add('')
 $md.Add("- 更新时间：$($now.ToString('yyyy-MM-dd HH:mm')) Asia/Shanghai")
 $md.Add("- 主机：$($env:COMPUTERNAME)")
@@ -535,16 +536,16 @@ mood:
       }
     }
   }
-  $nl = if ($dt -match "\r\n") { "\r\n" } else { "\n" }
-  $dtN = $dt -replace "\r\n", "\n"
+  $nl = if ($dt -match "\r\n") { "crlf" } else { "lf" }
+  $dtN = $dt -replace "\r\n", "`n"
   if ($dtN -match '(?m)^## 开发环境清单\s*$') {
-    $dtN = [regex]::Replace($dtN, '(?ms)^## 开发环境清单\s*\n.*?(?=^## |\z)', [System.Text.RegularExpressions.MatchEvaluator]{ param($m) $block + "\n" })
+    $dtN = [regex]::Replace($dtN, '(?ms)^## 开发环境清单\s*\n.*?(?=^## |\z)', [System.Text.RegularExpressions.MatchEvaluator]{ param($m) $block + "`n" })
   } elseif ($dtN -match '(?m)^## 项目清单\s*$') {
-    $dtN = [regex]::Replace($dtN, '(?m)^## 项目清单\s*$', [System.Text.RegularExpressions.MatchEvaluator]{ param($m) $block + "\n## 项目清单" }, 1)
+    $dtN = [regex]::Replace($dtN, '(?m)^## 项目清单\s*$', [System.Text.RegularExpressions.MatchEvaluator]{ param($m) $block + "`n## 项目清单" }, 1)
   } else {
-    $dtN = $dtN.TrimEnd() + "\n\n" + $block
+    $dtN = $dtN.TrimEnd() + "`n`n" + $block
   }
-  if ($nl -eq "\r\n") { $dtN = $dtN -replace "(?<!\r)\n", "\r\n" }
+  if ($nl -eq "crlf") { $dtN = $dtN -replace "(?<!\r)\n", "`r`n" }
   if ((SecretScan $dtN 'diary') -gt 0) { throw "日记密钥扫描未通过" }
   WriteText $diaryPath $dtN
   Write-Host "已更新 $diaryPath"
