@@ -2,7 +2,7 @@
 
 （由 `tools/audit-rayu-working-env.ps1` 自动生成；网页版：[dev-env.html](https://keepline.github.io/rayu-daily/dev-env.html)。所有密钥均已脱敏。）
 
-- 更新时间：2026-12-18 17:06 Asia/Shanghai
+- 更新时间：2026-12-18 20:04 Asia/Shanghai
 - 主机：RAYU-WORKING
 
 ## 硬件与系统
@@ -17,11 +17,11 @@
 | GPU（NVIDIA） | NVIDIA GeForce RTX 4090 · 驱动 616.92 · 显存 24564 MiB · CUDA 13.4 | `nvidia-smi` |  |
 | 显示适配器 · OrayIddDriver Device | 驱动 17.50.19.949 |  |  |
 | 显示适配器 · Intel(R) Graphics | 驱动 32.0.101.9033 |  |  |
-| 磁盘 C: | 1862 GB · 可用 918 GB |  |  |
+| 磁盘 C: | 1862 GB · 可用 939 GB |  |  |
 | 磁盘 D: | 3815 GB · 可用 592 GB |  |  |
 | 磁盘 E: | 3726 GB · 可用 1424 GB |  |  |
 | 磁盘 F: | 3726 GB · 可用 2945 GB · 新加卷 |  |  |
-| 磁盘 G: | 1862 GB · 可用 872 GB · Google Drive |  |  |
+| 磁盘 G: | 1862 GB · 可用 892 GB · Google Drive |  |  |
 | IPv4 · 以太网 5 | 10.8.4.11 |  |  |
 | IPv4 · 以太网 2 | 172.19.83.237 |  |  |
 | IPv4 · Tailscale | 100.71.144.30 |  |  |
@@ -110,7 +110,7 @@
 | Cursor | 3.6.31 | `C:\Program Files\cursor\Cursor.exe` |  |
 | VS Code | 1.138.0 | `C:\Users\shenyu\AppData\Local\Programs\Microsoft VS Code\Code.exe` |  |
 | Obsidian | 1.8.4.0 | `C:\Program Files\Obsidian\Obsidian.exe` |  |
-| Orca | 1.4.0.0 | `C:\Users\shenyu\AppData\Local\Programs\orca\Orca.exe` | 安装包版本 1.4.312 |
+| Orca | 1.4.0.0 | `C:\Users\shenyu\AppData\Local\Programs\orca\Orca.exe` | 安装包版本 1.4.313 |
 | Google Antigravity（桌面） | 2.39.0.0 | `C:\Users\shenyu\AppData\Local\Programs\antigravity\Antigravity.exe` |  |
 | DualMeter（额度挂件） | 1.1.5.0 | `C:\Users\shenyu\AppData\Local\Programs\DualMeter\DualMeter.exe` | 运行中 · 开机自启：是 |
 | Antigravity Tools | 4.0.4 |  |  |
@@ -138,6 +138,9 @@
 
 ## 更新日志
 
+- **2026-12-18 20:04** · 更新：检测到 2 处变化
+  - 变更：硬件与系统 › 磁盘 C:：1862 GB · 可用 918 GB → 1862 GB · 可用 939 GB
+  - 变更：硬件与系统 › 磁盘 G:：1862 GB · 可用 872 GB · Google Drive → 1862 GB · 可用 892 GB · Google Drive
 - **2026-12-18 17:05** · 首次盘点：建立 Rayu-Working 开发环境清单（106 项）
   - Blender：Blender 4.5.1 LTS、Blender 5.0.1、Blender 5.1.0、Blender 5.2.2 LTS；尚未安装 5.3+
   - 新建 dev-env.html 网页、DEV_ENV.md 与 data/dev-env.json，并接入日记
