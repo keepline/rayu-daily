@@ -13,6 +13,7 @@
 - [pixelfx](https://keepline.github.io/pixelfx/) · 像素特效画廊（warlock + Medusa） · [仓库](https://github.com/keepline/pixelfx)
 - [liveflora-ugc](https://keepline.github.io/liveflora-ugc/) · LiveFlora 活植工坊：三套程序化 UGC 题材（花间集 / 潮光工坊 / 灵芽工坊） · [仓库](https://github.com/keepline/liveflora-ugc)
 - [kestrel-rescue](https://keepline.github.io/kestrel-rescue/) · Kestrel Rescue 风眼营救：像素倾转旋翼无人战机 + 三地貌风场原型（Phase 0） · [仓库](https://github.com/keepline/kestrel-rescue)
+- [Skybound Isles 云海浮岛冲刺](https://skybound-isles.rayushen.workers.dev) · 海外 Web 三赛道跑酷（Workers 公开；本地 `D:\AI\skybound-isles`）
 
 ### 其它 keepline 站点 / 仓库
 

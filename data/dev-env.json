@@ -2,7 +2,7 @@
     "schema_version":  1,
     "title":  "Rayu-Working 开发环境清单",
     "host":  "RAYU-WORKING",
-    "updated_at":  "2026-12-19T20:04:38+08:00",
+    "updated_at":  "2026-12-20T20:07:35+08:00",
     "timezone":  "Asia/Shanghai (UTC+8)",
     "generator":  "tools/audit-rayu-working-env.ps1",
     "redaction":  "不含任何 API key / token / cookie / 密码 / webhook 密钥；仅记录服务名、方案、账号标识、Base URL、默认模型与配置状态",
@@ -46,11 +46,11 @@
                                          },
                                          {
                                              "name":  "磁盘 C:",
-                                             "value":  "1862 GB · 可用 992 GB"
+                                             "value":  "1862 GB · 可用 994 GB"
                                          },
                                          {
                                              "name":  "磁盘 D:",
-                                             "value":  "3815 GB · 可用 592 GB"
+                                             "value":  "3815 GB · 可用 591 GB"
                                          },
                                          {
                                              "name":  "磁盘 E:",
@@ -62,7 +62,7 @@
                                          },
                                          {
                                              "name":  "磁盘 G:",
-                                             "value":  "1862 GB · 可用 943 GB · Google Drive"
+                                             "value":  "1862 GB · 可用 944 GB · Google Drive"
                                          },
                                          {
                                              "name":  "IPv4 · 以太网 5",
@@ -634,6 +634,15 @@
                        }
                    ],
     "history":  [
+                    {
+                        "at":  "2026-12-20T20:07:35+08:00",
+                        "summary":  "更新：检测到 3 处变化",
+                        "changes":  [
+                                        "变更：硬件与系统 › 磁盘 C:：1862 GB · 可用 992 GB → 1862 GB · 可用 994 GB",
+                                        "变更：硬件与系统 › 磁盘 D:：3815 GB · 可用 592 GB → 3815 GB · 可用 591 GB",
+                                        "变更：硬件与系统 › 磁盘 G:：1862 GB · 可用 943 GB · Google Drive → 1862 GB · 可用 944 GB · Google Drive"
+                                    ]
+                    },
                     {
                         "at":  "2026-12-19T20:04:38+08:00",
                         "summary":  "更新：检测到 2 处变化",
