@@ -2,7 +2,7 @@
 
 （由 `tools/audit-rayu-working-env.ps1` 自动生成；网页版：[dev-env.html](https://keepline.github.io/rayu-daily/dev-env.html)。所有密钥均已脱敏。）
 
-- 更新时间：2026-12-21 20:03 Asia/Shanghai
+- 更新时间：2026-12-22 20:08 Asia/Shanghai
 - 主机：RAYU-WORKING
 
 ## 硬件与系统
@@ -17,11 +17,11 @@
 | GPU（NVIDIA） | NVIDIA GeForce RTX 4090 · 驱动 616.92 · 显存 24564 MiB · CUDA 13.4 | `nvidia-smi` |  |
 | 显示适配器 · OrayIddDriver Device | 驱动 17.50.19.949 |  |  |
 | 显示适配器 · Intel(R) Graphics | 驱动 32.0.101.9033 |  |  |
-| 磁盘 C: | 1862 GB · 可用 994 GB |  |  |
-| 磁盘 D: | 3815 GB · 可用 591 GB |  |  |
+| 磁盘 C: | 1862 GB · 可用 978 GB |  |  |
+| 磁盘 D: | 3815 GB · 可用 588 GB |  |  |
 | 磁盘 E: | 3726 GB · 可用 1424 GB |  |  |
 | 磁盘 F: | 3726 GB · 可用 2945 GB · 新加卷 |  |  |
-| 磁盘 G: | 1862 GB · 可用 945 GB · Google Drive |  |  |
+| 磁盘 G: | 1862 GB · 可用 929 GB · Google Drive |  |  |
 | IPv4 · 以太网 5 | 10.8.4.11 |  |  |
 | IPv4 · 以太网 2 | 172.19.83.237 |  |  |
 | IPv4 · Tailscale | 100.71.144.30 |  |  |
@@ -63,7 +63,7 @@
 | py | Python 3.14.2 | `C:\Windows\py.exe` |  |
 | uv | uv 0.13.0 (4ecd0eff2 2026-10-09 x86_64-pc-windows-msvc) | `C:\Users\shenyu\AppData\Local\hermes\data\bin\uv.exe` |  |
 | uvx | uvx 0.13.0 (4ecd0eff2 2026-10-09 x86_64-pc-windows-msvc) | `C:\Users\shenyu\AppData\Local\hermes\data\bin\uvx.exe` |  |
-| hermes | Hermes Agent v1.0.0 (2026.9.24) · stable · local 2e0157dd9307 | `C:\Users\shenyu\AppData\Local\hermes\bin\hermes.exe` | C:\Users\shenyu\AppData\Local\hermes\bin\hermes.exe → Hermes Agent v1.0.0 (2026.9.24) · stable · local 2e0157dd9307；C:\Users\shenyu\AppData\Local\hermes\bin\hermes.bat → Hermes Agent v0.13.0 (2026.5.7)；C:\Users\shenyu\AppData\Local\hermes\bin\hermes.cmd → Hermes Agent v1.0.0 (2026.9.24) · stable · local 2e0157dd9307；C:\Users\shenyu\AppData\Local\hermes\data\bin\hermes.exe → Hermes Agent v1.0.0 (2026.9.24) · stable · local 2e0157dd9307；C:\Users\shenyu\AppData\Local\hermes\hermes-agent\venv\Scripts\hermes.exe → Hermes Agent v0.13.0 (2026.5.7) |
+| hermes | Hermes Agent v1.0.8 (2026.9.24) · stable · local a6a705983d77 | `C:\Users\shenyu\AppData\Local\hermes\bin\hermes.exe` | C:\Users\shenyu\AppData\Local\hermes\bin\hermes.exe → Hermes Agent v1.0.8 (2026.9.24) · stable · local a6a705983d77；C:\Users\shenyu\AppData\Local\hermes\bin\hermes.bat → Hermes Agent v0.13.0 (2026.5.7)；C:\Users\shenyu\AppData\Local\hermes\bin\hermes.cmd → Hermes Agent v1.0.8 (2026.9.24) · stable · local a6a705983d77；C:\Users\shenyu\AppData\Local\hermes\data\bin\hermes.exe → Hermes Agent v1.0.8 (2026.9.24) · stable · local a6a705983d77；C:\Users\shenyu\AppData\Local\hermes\hermes-agent\venv\Scripts\hermes.exe → Hermes Agent v0.13.0 (2026.5.7) |
 | tailscale | 1.104.7 | `C:\Program Files\Tailscale\tailscale.exe` |  |
 | ffmpeg | ffmpeg version 8.1.1-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers | `C:\Users\shenyu\AppData\Local\Microsoft\WinGet\Packages\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-8.1.1-full_build\bin\ffmpeg.exe` |  |
 | docker | Docker version 29.2.1, build a5c7197 | `C:\Program Files\Docker\Docker\resources\bin\docker.exe` | Docker Desktop 4.63.0（守护进程未运行时仅显示客户端版本） |
@@ -133,11 +133,17 @@
 | blender-community | C:\Users\shenyu\AppData\Local\hermes\data\bin\uvx.exe mcp-for-blender | `C:\Users\shenyu\.cursor\mcp.json` | 社区版 MCP for Blender（ahujasid/mcp-for-blender），默认端口 9876，与 Lab MCP 共用端口需手动切换 |
 | blender | python d:\AI\cursor\blender_MCP\blender_mcp_bridge.py | `D:\AI\cursor\blender_MCP\.cursor\mcp.json` | 官方 Lab MCP 桥接（blender_mcp_bridge.py），默认端口 9876 |
 | blender-community | C:\Users\shenyu\AppData\Local\hermes\data\bin\uvx.exe mcp-for-blender | `D:\AI\cursor\blender_MCP\.cursor\mcp.json` | 社区版 MCP for Blender（ahujasid/mcp-for-blender），默认端口 9876，与 Lab MCP 共用端口需手动切换 |
-| node_repl | C:\Program Files\WindowsApps\OpenAI.Codex_26.1212.5555.0_x64__2p2nqsd0c76g0\app\resources\cua_node\bin\node_repl.exe | `C:\Users\shenyu\.codex\config.toml` | Codex 配置内的 MCP 服务 |
+| node_repl | C:\Program Files\WindowsApps\OpenAI.Codex_26.1215.9514.0_x64__2p2nqsd0c76g0\app\resources\cua_node\bin\node_repl.exe | `C:\Users\shenyu\.codex\config.toml` | Codex 配置内的 MCP 服务 |
 | tuanjie | C:\Users\shenyu\AppData\Local\Programs\Tuanjie Cowork\cli\bin\win32-x64\codely.exe serve unity-mcp --stdio --unity-project-path D:\UnityProjects\PixelFxLab | `C:\Users\shenyu\.codex\config.toml` | Codex 配置内的 MCP 服务 |
 
 ## 更新日志
 
+- **2026-12-22 20:08** · 更新：检测到 5 处变化
+  - 变更：硬件与系统 › 磁盘 C:：1862 GB · 可用 994 GB → 1862 GB · 可用 978 GB
+  - 变更：硬件与系统 › 磁盘 D:：3815 GB · 可用 591 GB → 3815 GB · 可用 588 GB
+  - 变更：硬件与系统 › 磁盘 G:：1862 GB · 可用 945 GB · Google Drive → 1862 GB · 可用 929 GB · Google Drive
+  - 变更：CLI 工具与运行时 › hermes [C:\Users\shenyu\AppData\Local\hermes\bin\hermes.exe]：Hermes Agent v1.0.0 (2026.9.24) · stable · local 2e0157dd9307 → Hermes Agent v1.0.8 (2026.9.24) · stable · local a6a705983d77
+  - 变更：MCP 服务 › node_repl [C:\Users\shenyu\.codex\config.toml]：C:\Program Files\WindowsApps\OpenAI.Codex_26.1212.5555.0_x64__2p2nqsd0c76g0\app\resources\cua_node\bin\node_repl.exe → C:\Program Files\WindowsApps\OpenAI.Codex_26.1215.9514.0_x64__2p2nqsd0c76g0\app\resources\cua_node\bin\node_repl.exe
 - **2026-12-21 20:03** · 更新：检测到 1 处变化
   - 变更：硬件与系统 › 磁盘 G:：1862 GB · 可用 944 GB · Google Drive → 1862 GB · 可用 945 GB · Google Drive
 - **2026-12-20 20:07** · 更新：检测到 3 处变化
