@@ -2,7 +2,7 @@
 
 （由 `tools/audit-rayu-working-env.ps1` 自动生成；网页版：[dev-env.html](https://keepline.github.io/rayu-daily/dev-env.html)。所有密钥均已脱敏。）
 
-- 更新时间：2026-12-22 20:08 Asia/Shanghai
+- 更新时间：2026-12-23 20:02 Asia/Shanghai
 - 主机：RAYU-WORKING
 
 ## 硬件与系统
