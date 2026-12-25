@@ -2,7 +2,7 @@
 
 （由 `tools/audit-rayu-working-env.ps1` 自动生成；网页版：[dev-env.html](https://keepline.github.io/rayu-daily/dev-env.html)。所有密钥均已脱敏。）
 
-- 更新时间：2026-12-24 19:58 Asia/Shanghai
+- 更新时间：2026-12-25 19:59 Asia/Shanghai
 - 主机：RAYU-WORKING
 
 ## 硬件与系统
@@ -17,11 +17,11 @@
 | GPU（NVIDIA） | NVIDIA GeForce RTX 4090 · 驱动 616.92 · 显存 24564 MiB · CUDA 13.4 | `nvidia-smi` |  |
 | 显示适配器 · OrayIddDriver Device | 驱动 17.50.19.949 |  |  |
 | 显示适配器 · Intel(R) Graphics | 驱动 32.0.101.9033 |  |  |
-| 磁盘 C: | 1862 GB · 可用 975 GB |  |  |
+| 磁盘 C: | 1862 GB · 可用 974 GB |  |  |
 | 磁盘 D: | 3815 GB · 可用 588 GB |  |  |
 | 磁盘 E: | 3726 GB · 可用 1424 GB |  |  |
 | 磁盘 F: | 3726 GB · 可用 2945 GB · 新加卷 |  |  |
-| 磁盘 G: | 1862 GB · 可用 926 GB · Google Drive |  |  |
+| 磁盘 G: | 1862 GB · 可用 925 GB · Google Drive |  |  |
 | IPv4 · 以太网 5 | 10.8.4.11 |  |  |
 | IPv4 · 以太网 2 | 172.19.83.237 |  |  |
 | IPv4 · Tailscale | 100.71.144.30 |  |  |
@@ -138,6 +138,9 @@
 
 ## 更新日志
 
+- **2026-12-25 19:59** · 更新：检测到 2 处变化
+  - 变更：硬件与系统 › 磁盘 C:：1862 GB · 可用 975 GB → 1862 GB · 可用 974 GB
+  - 变更：硬件与系统 › 磁盘 G:：1862 GB · 可用 926 GB · Google Drive → 1862 GB · 可用 925 GB · Google Drive
 - **2026-12-24 19:58** · 更新：检测到 2 处变化
   - 变更：硬件与系统 › 磁盘 C:：1862 GB · 可用 978 GB → 1862 GB · 可用 975 GB
   - 变更：硬件与系统 › 磁盘 G:：1862 GB · 可用 929 GB · Google Drive → 1862 GB · 可用 926 GB · Google Drive
