@@ -2,7 +2,7 @@
 
 （由 `tools/audit-rayu-working-env.ps1` 自动生成；网页版：[dev-env.html](https://keepline.github.io/rayu-daily/dev-env.html)。所有密钥均已脱敏。）
 
-- 更新时间：2026-12-27 20:03 Asia/Shanghai
+- 更新时间：2026-12-28 20:07 Asia/Shanghai
 - 主机：RAYU-WORKING
 
 ## 硬件与系统
@@ -119,10 +119,10 @@
 | Ollama | 0.32.14 |  |  |
 | Visual Studio 生成工具 2022 | 17.14.23 |  |  |
 | 微信开发者工具 | 2.02.2609240 |  |  |
-| 火绒终端安全 | 2.0.20.3 |  |  |
+| 火绒终端安全 | 2.0.20.5 |  |  |
 | Docker Desktop | 4.63.0 |  |  |
 | WSL | 3.0.5.0 |  |  |
-| Grok Bot（桌面） | 1.13.1 |  |  |
+| Grok Bot（桌面） | 1.15.1 |  |  |
 
 ## MCP 服务
 
@@ -133,11 +133,15 @@
 | blender-community | C:\Users\shenyu\AppData\Local\hermes\data\bin\uvx.exe mcp-for-blender | `C:\Users\shenyu\.cursor\mcp.json` | 社区版 MCP for Blender（ahujasid/mcp-for-blender），默认端口 9876，与 Lab MCP 共用端口需手动切换 |
 | blender | python d:\AI\cursor\blender_MCP\blender_mcp_bridge.py | `D:\AI\cursor\blender_MCP\.cursor\mcp.json` | 官方 Lab MCP 桥接（blender_mcp_bridge.py），默认端口 9876 |
 | blender-community | C:\Users\shenyu\AppData\Local\hermes\data\bin\uvx.exe mcp-for-blender | `D:\AI\cursor\blender_MCP\.cursor\mcp.json` | 社区版 MCP for Blender（ahujasid/mcp-for-blender），默认端口 9876，与 Lab MCP 共用端口需手动切换 |
-| node_repl | C:\Program Files\WindowsApps\OpenAI.Codex_26.1215.9514.0_x64__2p2nqsd0c76g0\app\resources\cua_node\bin\node_repl.exe | `C:\Users\shenyu\.codex\config.toml` | Codex 配置内的 MCP 服务 |
+| node_repl | C:\Program Files\WindowsApps\OpenAI.Codex_26.1218.6710.0_x64__2p2nqsd0c76g0\app\resources\cua_node\bin\node_repl.exe | `C:\Users\shenyu\.codex\config.toml` | Codex 配置内的 MCP 服务 |
 | tuanjie | C:\Users\shenyu\AppData\Local\Programs\Tuanjie Cowork\cli\bin\win32-x64\codely.exe serve unity-mcp --stdio --unity-project-path D:\UnityProjects\PixelFxLab | `C:\Users\shenyu\.codex\config.toml` | Codex 配置内的 MCP 服务 |
 
 ## 更新日志
 
+- **2026-12-28 20:07** · 更新：检测到 3 处变化
+  - 变更：创作与开发软件 › 火绒终端安全：2.0.20.3 → 2.0.20.5
+  - 变更：创作与开发软件 › Grok Bot（桌面）：1.13.1 → 1.15.1
+  - 变更：MCP 服务 › node_repl [C:\Users\shenyu\.codex\config.toml]：C:\Program Files\WindowsApps\OpenAI.Codex_26.1215.9514.0_x64__2p2nqsd0c76g0\app\resources\cua_node\bin\node_repl.exe → C:\Program Files\WindowsApps\OpenAI.Codex_26.1218.6710.0_x64__2p2nqsd0c76g0\app\resources\cua_node\bin\node_repl.exe
 - **2026-12-27 20:03** · 更新：检测到 2 处变化
   - 变更：硬件与系统 › 磁盘 C:：1862 GB · 可用 997 GB → 1862 GB · 可用 996 GB
   - 变更：硬件与系统 › 磁盘 G:：1862 GB · 可用 947 GB · Google Drive → 1862 GB · 可用 946 GB · Google Drive

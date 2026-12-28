@@ -2,7 +2,7 @@
     "schema_version":  1,
     "title":  "Rayu-Working 开发环境清单",
     "host":  "RAYU-WORKING",
-    "updated_at":  "2026-12-27T20:03:59+08:00",
+    "updated_at":  "2026-12-28T20:07:22+08:00",
     "timezone":  "Asia/Shanghai (UTC+8)",
     "generator":  "tools/audit-rayu-working-env.ps1",
     "redaction":  "不含任何 API key / token / cookie / 密码 / webhook 密钥；仅记录服务名、方案、账号标识、Base URL、默认模型与配置状态",
@@ -557,7 +557,7 @@
                                          },
                                          {
                                              "name":  "火绒终端安全",
-                                             "value":  "2.0.20.3",
+                                             "value":  "2.0.20.5",
                                              "status":  "installed"
                                          },
                                          {
@@ -572,7 +572,7 @@
                                          },
                                          {
                                              "name":  "Grok Bot（桌面）",
-                                             "value":  "1.13.1",
+                                             "value":  "1.15.1",
                                              "status":  "installed"
                                          }
                                      ]
@@ -618,7 +618,7 @@
                                          },
                                          {
                                              "name":  "node_repl",
-                                             "value":  "C:\\Program Files\\WindowsApps\\OpenAI.Codex_26.1215.9514.0_x64__2p2nqsd0c76g0\\app\\resources\\cua_node\\bin\\node_repl.exe",
+                                             "value":  "C:\\Program Files\\WindowsApps\\OpenAI.Codex_26.1218.6710.0_x64__2p2nqsd0c76g0\\app\\resources\\cua_node\\bin\\node_repl.exe",
                                              "path":  "C:\\Users\\shenyu\\.codex\\config.toml",
                                              "note":  "Codex 配置内的 MCP 服务",
                                              "status":  "configured"
@@ -634,6 +634,15 @@
                        }
                    ],
     "history":  [
+                    {
+                        "at":  "2026-12-28T20:07:22+08:00",
+                        "summary":  "更新：检测到 3 处变化",
+                        "changes":  [
+                                        "变更：创作与开发软件 › 火绒终端安全：2.0.20.3 → 2.0.20.5",
+                                        "变更：创作与开发软件 › Grok Bot（桌面）：1.13.1 → 1.15.1",
+                                        "变更：MCP 服务 › node_repl [C:\\Users\\shenyu\\.codex\\config.toml]：C:\\Program Files\\WindowsApps\\OpenAI.Codex_26.1215.9514.0_x64__2p2nqsd0c76g0\\app\\resources\\cua_node\\bin\\node_repl.exe → C:\\Program Files\\WindowsApps\\OpenAI.Codex_26.1218.6710.0_x64__2p2nqsd0c76g0\\app\\resources\\cua_node\\bin\\node_repl.exe"
+                                    ]
+                    },
                     {
                         "at":  "2026-12-27T20:03:59+08:00",
                         "summary":  "更新：检测到 2 处变化",
