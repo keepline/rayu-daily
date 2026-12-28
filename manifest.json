@@ -1,13 +1,21 @@
 {
-  "generated_at": "2026-12-27T20:04:00+08:00",
+  "generated_at": "2026-12-28T19:16:38+08:00",
   "days": [
+    {
+      "date": "2026-12-28",
+      "title": "用量快照",
+      "weather": "",
+      "mood": "",
+      "summary": "",
+      "words": 314
+    },
     {
       "date": "2026-12-27",
       "title": "AI 术语小抄 · Houdini22 资讯简报与周报 · 抓大鹅产品简报",
       "weather": "",
       "mood": "",
       "summary": "",
-      "words": 1192
+      "words": 3143
     },
     {
       "date": "2026-12-26",
