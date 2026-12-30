@@ -2,7 +2,7 @@
 
 （由 `tools/audit-rayu-working-env.ps1` 自动生成；网页版：[dev-env.html](https://keepline.github.io/rayu-daily/dev-env.html)。所有密钥均已脱敏。）
 
-- 更新时间：2026-12-29 20:12 Asia/Shanghai
+- 更新时间：2026-12-30 20:06 Asia/Shanghai
 - 主机：RAYU-WORKING
 
 ## 硬件与系统
@@ -17,11 +17,11 @@
 | GPU（NVIDIA） | NVIDIA GeForce RTX 4090 · 驱动 616.92 · 显存 24564 MiB · CUDA 13.4 | `nvidia-smi` |  |
 | 显示适配器 · OrayIddDriver Device | 驱动 17.50.19.949 |  |  |
 | 显示适配器 · Intel(R) Graphics | 驱动 32.0.101.9033 |  |  |
-| 磁盘 C: | 1862 GB · 可用 990 GB |  |  |
+| 磁盘 C: | 1862 GB · 可用 986 GB |  |  |
 | 磁盘 D: | 3815 GB · 可用 588 GB |  |  |
 | 磁盘 E: | 3726 GB · 可用 1424 GB |  |  |
 | 磁盘 F: | 3726 GB · 可用 2945 GB · 新加卷 |  |  |
-| 磁盘 G: | 1862 GB · 可用 941 GB · Google Drive |  |  |
+| 磁盘 G: | 1862 GB · 可用 936 GB · Google Drive |  |  |
 | IPv4 · 以太网 5 | 10.8.4.11 |  |  |
 | IPv4 · 以太网 2 | 172.19.83.237 |  |  |
 | IPv4 · Tailscale | 100.71.144.30 |  |  |
@@ -51,7 +51,7 @@
 
 | 项目 | 值 | 路径 | 备注 |
 | --- | --- | --- | --- |
-| codex | codex-cli 0.177.4 | `C:\Users\shenyu\AppData\Roaming\npm\codex.ps1` |  |
+| codex | codex-cli 0.180.0 | `C:\Users\shenyu\AppData\Roaming\npm\codex.ps1` |  |
 | agy | 1.5.32 | `C:\Users\shenyu\AppData\Local\agy\bin\agy.exe` | Google Antigravity CLI（不在 PATH，位于 %LOCALAPPDATA%\agy\bin） |
 | gh | gh version 2.106.0 (2026-11-25) | `C:\Program Files\GitHub CLI\gh.exe` |  |
 | git | git version 2.51.0.windows.2 | `C:\Program Files\Git\cmd\git.exe` |  |
@@ -110,7 +110,7 @@
 | Cursor | 3.6.31 | `C:\Program Files\cursor\Cursor.exe` |  |
 | VS Code | 1.138.0 | `C:\Users\shenyu\AppData\Local\Programs\Microsoft VS Code\Code.exe` |  |
 | Obsidian | 1.8.4.0 | `C:\Program Files\Obsidian\Obsidian.exe` |  |
-| Orca | 1.4.0.0 | `C:\Users\shenyu\AppData\Local\Programs\orca\Orca.exe` | 安装包版本 1.4.313 |
+| Orca | 1.4.0.0 | `C:\Users\shenyu\AppData\Local\Programs\orca\Orca.exe` | 安装包版本 1.4.327 |
 | Google Antigravity（桌面） | 2.39.0.0 | `C:\Users\shenyu\AppData\Local\Programs\antigravity\Antigravity.exe` |  |
 | DualMeter（额度挂件） | 1.1.5.0 | `C:\Users\shenyu\AppData\Local\Programs\DualMeter\DualMeter.exe` | 运行中 · 开机自启：是 |
 | Antigravity Tools | 4.0.4 |  |  |
@@ -138,6 +138,10 @@
 
 ## 更新日志
 
+- **2026-12-30 20:06** · 更新：检测到 3 处变化
+  - 变更：硬件与系统 › 磁盘 C:：1862 GB · 可用 990 GB → 1862 GB · 可用 986 GB
+  - 变更：硬件与系统 › 磁盘 G:：1862 GB · 可用 941 GB · Google Drive → 1862 GB · 可用 936 GB · Google Drive
+  - 变更：CLI 工具与运行时 › codex [C:\Users\shenyu\AppData\Roaming\npm\codex.ps1]：codex-cli 0.177.4 → codex-cli 0.180.0
 - **2026-12-29 20:12** · 更新：检测到 2 处变化
   - 变更：硬件与系统 › 磁盘 C:：1862 GB · 可用 996 GB → 1862 GB · 可用 990 GB
   - 变更：硬件与系统 › 磁盘 G:：1862 GB · 可用 946 GB · Google Drive → 1862 GB · 可用 941 GB · Google Drive

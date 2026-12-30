@@ -2,7 +2,7 @@
     "schema_version":  1,
     "title":  "Rayu-Working 开发环境清单",
     "host":  "RAYU-WORKING",
-    "updated_at":  "2026-12-29T20:12:02+08:00",
+    "updated_at":  "2026-12-30T20:06:36+08:00",
     "timezone":  "Asia/Shanghai (UTC+8)",
     "generator":  "tools/audit-rayu-working-env.ps1",
     "redaction":  "不含任何 API key / token / cookie / 密码 / webhook 密钥；仅记录服务名、方案、账号标识、Base URL、默认模型与配置状态",
@@ -46,7 +46,7 @@
                                          },
                                          {
                                              "name":  "磁盘 C:",
-                                             "value":  "1862 GB · 可用 990 GB"
+                                             "value":  "1862 GB · 可用 986 GB"
                                          },
                                          {
                                              "name":  "磁盘 D:",
@@ -62,7 +62,7 @@
                                          },
                                          {
                                              "name":  "磁盘 G:",
-                                             "value":  "1862 GB · 可用 941 GB · Google Drive"
+                                             "value":  "1862 GB · 可用 936 GB · Google Drive"
                                          },
                                          {
                                              "name":  "IPv4 · 以太网 5",
@@ -182,7 +182,7 @@
                            "items":  [
                                          {
                                              "name":  "codex",
-                                             "value":  "codex-cli 0.177.4",
+                                             "value":  "codex-cli 0.180.0",
                                              "path":  "C:\\Users\\shenyu\\AppData\\Roaming\\npm\\codex.ps1",
                                              "status":  "installed"
                                          },
@@ -509,7 +509,7 @@
                                              "name":  "Orca",
                                              "value":  "1.4.0.0",
                                              "path":  "C:\\Users\\shenyu\\AppData\\Local\\Programs\\orca\\Orca.exe",
-                                             "note":  "安装包版本 1.4.313",
+                                             "note":  "安装包版本 1.4.327",
                                              "status":  "installed"
                                          },
                                          {
@@ -634,6 +634,15 @@
                        }
                    ],
     "history":  [
+                    {
+                        "at":  "2026-12-30T20:06:36+08:00",
+                        "summary":  "更新：检测到 3 处变化",
+                        "changes":  [
+                                        "变更：硬件与系统 › 磁盘 C:：1862 GB · 可用 990 GB → 1862 GB · 可用 986 GB",
+                                        "变更：硬件与系统 › 磁盘 G:：1862 GB · 可用 941 GB · Google Drive → 1862 GB · 可用 936 GB · Google Drive",
+                                        "变更：CLI 工具与运行时 › codex [C:\\Users\\shenyu\\AppData\\Roaming\\npm\\codex.ps1]：codex-cli 0.177.4 → codex-cli 0.180.0"
+                                    ]
+                    },
                     {
                         "at":  "2026-12-29T20:12:02+08:00",
                         "summary":  "更新：检测到 2 处变化",
