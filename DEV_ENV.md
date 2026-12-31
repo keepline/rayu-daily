@@ -2,7 +2,7 @@
 
 （由 `tools/audit-rayu-working-env.ps1` 自动生成；网页版：[dev-env.html](https://keepline.github.io/rayu-daily/dev-env.html)。所有密钥均已脱敏。）
 
-- 更新时间：2026-12-30 20:06 Asia/Shanghai
+- 更新时间：2026-12-31 20:04 Asia/Shanghai
 - 主机：RAYU-WORKING
 
 ## 硬件与系统
@@ -17,11 +17,11 @@
 | GPU（NVIDIA） | NVIDIA GeForce RTX 4090 · 驱动 616.92 · 显存 24564 MiB · CUDA 13.4 | `nvidia-smi` |  |
 | 显示适配器 · OrayIddDriver Device | 驱动 17.50.19.949 |  |  |
 | 显示适配器 · Intel(R) Graphics | 驱动 32.0.101.9033 |  |  |
-| 磁盘 C: | 1862 GB · 可用 986 GB |  |  |
-| 磁盘 D: | 3815 GB · 可用 588 GB |  |  |
+| 磁盘 C: | 1862 GB · 可用 978 GB |  |  |
+| 磁盘 D: | 3815 GB · 可用 587 GB |  |  |
 | 磁盘 E: | 3726 GB · 可用 1424 GB |  |  |
 | 磁盘 F: | 3726 GB · 可用 2945 GB · 新加卷 |  |  |
-| 磁盘 G: | 1862 GB · 可用 936 GB · Google Drive |  |  |
+| 磁盘 G: | 1862 GB · 可用 929 GB · Google Drive |  |  |
 | IPv4 · 以太网 5 | 10.8.4.11 |  |  |
 | IPv4 · 以太网 2 | 172.19.83.237 |  |  |
 | IPv4 · Tailscale | 100.71.144.30 |  |  |
@@ -41,7 +41,7 @@
 | 订阅 · Cursor | Cursor Team（团队周额度） | `https://cursor.com/dashboard?tab=usage` |  |
 | 订阅 · Google AI Pro | Google AI Pro (5 TB) 年付，经港区 Google Play 购买（官方确认港区付款无法获得 Antigravity Pro 权益；已申请退款并取消，处理中） |  | 截至 2026-11-30 的记录 |
 | 订阅 · Tripo Studio | Max 方案 · 账号 ryuuuuu | `https://studio.tripo3d.ai/` |  |
-| Codex 配置（config.toml） | model = gpt-6.3-astra · reasoning = xhigh · provider = 默认（OpenAI / ChatGPT 登录） · windows sandbox = elevated | `C:\Users\shenyu\.codex\config.toml` | Codex 内 MCP：node_repl、tuanjie |
+| Codex 配置（config.toml） | model = gpt-6.3-astra · reasoning = ultra · provider = 默认（OpenAI / ChatGPT 登录） · windows sandbox = elevated | `C:\Users\shenyu\.codex\config.toml` | Codex 内 MCP：node_repl、tuanjie |
 | Hermes Agent 模型配置 | default = anthropic/claude-sonnet-4.6 · provider = custom · base_url = https://llm.ziy.cc/v1 | `C:\Users\shenyu\.hermes\config.yaml` | 仅记录模型 / 提供方 / Base URL，密钥不读取 |
 | GitHub | gh：gh CLI 未登录（git 推送走 Git Credential Manager） · git user.name = keepline | `https://github.com/keepline` |  |
 | Cursor Origin | 命名空间 kunpo（活跃仓库如 kunpo/ai-brief） | `https://cursor.com/codebase/kunpo` | 来自长期记录，未在本机校验 |
@@ -108,7 +108,7 @@
 | Revit 2026 | 26.2.0.20 |  |  |
 | Bambu Studio | 02.09.01.70 |  |  |
 | Cursor | 3.6.31 | `C:\Program Files\cursor\Cursor.exe` |  |
-| VS Code | 1.138.0 | `C:\Users\shenyu\AppData\Local\Programs\Microsoft VS Code\Code.exe` |  |
+| VS Code | 1.151.1 | `C:\Users\shenyu\AppData\Local\Programs\Microsoft VS Code\Code.exe` |  |
 | Obsidian | 1.8.4.0 | `C:\Program Files\Obsidian\Obsidian.exe` |  |
 | Orca | 1.4.0.0 | `C:\Users\shenyu\AppData\Local\Programs\orca\Orca.exe` | 安装包版本 1.4.327 |
 | Google Antigravity（桌面） | 2.39.0.0 | `C:\Users\shenyu\AppData\Local\Programs\antigravity\Antigravity.exe` |  |
@@ -122,7 +122,7 @@
 | 火绒终端安全 | 2.0.20.5 |  |  |
 | Docker Desktop | 4.63.0 |  |  |
 | WSL | 3.0.5.0 |  |  |
-| Grok Bot（桌面） | 1.15.1 |  |  |
+| Grok Bot（桌面） | 1.17.0 |  |  |
 
 ## MCP 服务
 
@@ -133,11 +133,19 @@
 | blender-community | C:\Users\shenyu\AppData\Local\hermes\data\bin\uvx.exe mcp-for-blender | `C:\Users\shenyu\.cursor\mcp.json` | 社区版 MCP for Blender（ahujasid/mcp-for-blender），默认端口 9876，与 Lab MCP 共用端口需手动切换 |
 | blender | python d:\AI\cursor\blender_MCP\blender_mcp_bridge.py | `D:\AI\cursor\blender_MCP\.cursor\mcp.json` | 官方 Lab MCP 桥接（blender_mcp_bridge.py），默认端口 9876 |
 | blender-community | C:\Users\shenyu\AppData\Local\hermes\data\bin\uvx.exe mcp-for-blender | `D:\AI\cursor\blender_MCP\.cursor\mcp.json` | 社区版 MCP for Blender（ahujasid/mcp-for-blender），默认端口 9876，与 Lab MCP 共用端口需手动切换 |
-| node_repl | C:\Program Files\WindowsApps\OpenAI.Codex_26.1218.6710.0_x64__2p2nqsd0c76g0\app\resources\cua_node\bin\node_repl.exe | `C:\Users\shenyu\.codex\config.toml` | Codex 配置内的 MCP 服务 |
+| node_repl | C:\Program Files\WindowsApps\OpenAI.Codex_26.1218.14179.0_x64__2p2nqsd0c76g0\app\resources\cua_node\bin\node_repl.exe | `C:\Users\shenyu\.codex\config.toml` | Codex 配置内的 MCP 服务 |
 | tuanjie | C:\Users\shenyu\AppData\Local\Programs\Tuanjie Cowork\cli\bin\win32-x64\codely.exe serve unity-mcp --stdio --unity-project-path D:\UnityProjects\PixelFxLab | `C:\Users\shenyu\.codex\config.toml` | Codex 配置内的 MCP 服务 |
 
 ## 更新日志
 
+- **2026-12-31 20:04** · 更新：检测到 7 处变化
+  - 变更：硬件与系统 › 磁盘 C:：1862 GB · 可用 986 GB → 1862 GB · 可用 978 GB
+  - 变更：硬件与系统 › 磁盘 D:：3815 GB · 可用 588 GB → 3815 GB · 可用 587 GB
+  - 变更：硬件与系统 › 磁盘 G:：1862 GB · 可用 936 GB · Google Drive → 1862 GB · 可用 929 GB · Google Drive
+  - 变更：订阅与 AI / 模型配置（已脱敏） › Codex 配置（config.toml） [C:\Users\shenyu\.codex\config.toml]：model = gpt-6.3-astra · reasoning = xhigh · provider = 默认（OpenAI / ChatGPT 登录） · windows sandbox = elevated → model = gpt-6.3-astra · reasoning = ultra · provider = 默认（OpenAI / ChatGPT 登录） · windows sandbox = elevated
+  - 变更：创作与开发软件 › VS Code [C:\Users\shenyu\AppData\Local\Programs\Microsoft VS Code\Code.exe]：1.138.0 → 1.151.1
+  - 变更：创作与开发软件 › Grok Bot（桌面）：1.15.1 → 1.17.0
+  - 变更：MCP 服务 › node_repl [C:\Users\shenyu\.codex\config.toml]：C:\Program Files\WindowsApps\OpenAI.Codex_26.1218.6710.0_x64__2p2nqsd0c76g0\app\resources\cua_node\bin\node_repl.exe → C:\Program Files\WindowsApps\OpenAI.Codex_26.1218.14179.0_x64__2p2nqsd0c76g0\app\resources\cua_node\bin\node_repl.exe
 - **2026-12-30 20:06** · 更新：检测到 3 处变化
   - 变更：硬件与系统 › 磁盘 C:：1862 GB · 可用 990 GB → 1862 GB · 可用 986 GB
   - 变更：硬件与系统 › 磁盘 G:：1862 GB · 可用 941 GB · Google Drive → 1862 GB · 可用 936 GB · Google Drive

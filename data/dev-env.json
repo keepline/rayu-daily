@@ -2,7 +2,7 @@
     "schema_version":  1,
     "title":  "Rayu-Working 开发环境清单",
     "host":  "RAYU-WORKING",
-    "updated_at":  "2026-12-30T20:06:36+08:00",
+    "updated_at":  "2026-12-31T20:04:17+08:00",
     "timezone":  "Asia/Shanghai (UTC+8)",
     "generator":  "tools/audit-rayu-working-env.ps1",
     "redaction":  "不含任何 API key / token / cookie / 密码 / webhook 密钥；仅记录服务名、方案、账号标识、Base URL、默认模型与配置状态",
@@ -46,11 +46,11 @@
                                          },
                                          {
                                              "name":  "磁盘 C:",
-                                             "value":  "1862 GB · 可用 986 GB"
+                                             "value":  "1862 GB · 可用 978 GB"
                                          },
                                          {
                                              "name":  "磁盘 D:",
-                                             "value":  "3815 GB · 可用 588 GB"
+                                             "value":  "3815 GB · 可用 587 GB"
                                          },
                                          {
                                              "name":  "磁盘 E:",
@@ -62,7 +62,7 @@
                                          },
                                          {
                                              "name":  "磁盘 G:",
-                                             "value":  "1862 GB · 可用 936 GB · Google Drive"
+                                             "value":  "1862 GB · 可用 929 GB · Google Drive"
                                          },
                                          {
                                              "name":  "IPv4 · 以太网 5",
@@ -145,7 +145,7 @@
                                          },
                                          {
                                              "name":  "Codex 配置（config.toml）",
-                                             "value":  "model = gpt-6.3-astra · reasoning = xhigh · provider = 默认（OpenAI / ChatGPT 登录） · windows sandbox = elevated",
+                                             "value":  "model = gpt-6.3-astra · reasoning = ultra · provider = 默认（OpenAI / ChatGPT 登录） · windows sandbox = elevated",
                                              "path":  "C:\\Users\\shenyu\\.codex\\config.toml",
                                              "note":  "Codex 内 MCP：node_repl、tuanjie",
                                              "status":  "configured"
@@ -495,7 +495,7 @@
                                          },
                                          {
                                              "name":  "VS Code",
-                                             "value":  "1.138.0",
+                                             "value":  "1.151.1",
                                              "path":  "C:\\Users\\shenyu\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
                                              "status":  "installed"
                                          },
@@ -572,7 +572,7 @@
                                          },
                                          {
                                              "name":  "Grok Bot（桌面）",
-                                             "value":  "1.15.1",
+                                             "value":  "1.17.0",
                                              "status":  "installed"
                                          }
                                      ]
@@ -618,7 +618,7 @@
                                          },
                                          {
                                              "name":  "node_repl",
-                                             "value":  "C:\\Program Files\\WindowsApps\\OpenAI.Codex_26.1218.6710.0_x64__2p2nqsd0c76g0\\app\\resources\\cua_node\\bin\\node_repl.exe",
+                                             "value":  "C:\\Program Files\\WindowsApps\\OpenAI.Codex_26.1218.14179.0_x64__2p2nqsd0c76g0\\app\\resources\\cua_node\\bin\\node_repl.exe",
                                              "path":  "C:\\Users\\shenyu\\.codex\\config.toml",
                                              "note":  "Codex 配置内的 MCP 服务",
                                              "status":  "configured"
@@ -634,6 +634,19 @@
                        }
                    ],
     "history":  [
+                    {
+                        "at":  "2026-12-31T20:04:17+08:00",
+                        "summary":  "更新：检测到 7 处变化",
+                        "changes":  [
+                                        "变更：硬件与系统 › 磁盘 C:：1862 GB · 可用 986 GB → 1862 GB · 可用 978 GB",
+                                        "变更：硬件与系统 › 磁盘 D:：3815 GB · 可用 588 GB → 3815 GB · 可用 587 GB",
+                                        "变更：硬件与系统 › 磁盘 G:：1862 GB · 可用 936 GB · Google Drive → 1862 GB · 可用 929 GB · Google Drive",
+                                        "变更：订阅与 AI / 模型配置（已脱敏） › Codex 配置（config.toml） [C:\\Users\\shenyu\\.codex\\config.toml]：model = gpt-6.3-astra · reasoning = xhigh · provider = 默认（OpenAI / ChatGPT 登录） · windows sandbox = elevated → model = gpt-6.3-astra · reasoning = ultra · provider = 默认（OpenAI / ChatGPT 登录） · windows sandbox = elevated",
+                                        "变更：创作与开发软件 › VS Code [C:\\Users\\shenyu\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe]：1.138.0 → 1.151.1",
+                                        "变更：创作与开发软件 › Grok Bot（桌面）：1.15.1 → 1.17.0",
+                                        "变更：MCP 服务 › node_repl [C:\\Users\\shenyu\\.codex\\config.toml]：C:\\Program Files\\WindowsApps\\OpenAI.Codex_26.1218.6710.0_x64__2p2nqsd0c76g0\\app\\resources\\cua_node\\bin\\node_repl.exe → C:\\Program Files\\WindowsApps\\OpenAI.Codex_26.1218.14179.0_x64__2p2nqsd0c76g0\\app\\resources\\cua_node\\bin\\node_repl.exe"
+                                    ]
+                    },
                     {
                         "at":  "2026-12-30T20:06:36+08:00",
                         "summary":  "更新：检测到 3 处变化",
